@@ -1,6 +1,6 @@
 cask "uphora" do
-  version "1.2"
-  sha256 "b95f9b14118a6c6b9d823855d5863dbbc9ae903f9eacbda4e56f5dd558893d60"
+  version "1.4"
+  sha256 "c71110b55e564204206ba04d272abdbe26c4526b27aebd495e8b8e46e0a63c56"
 
   url "https://github.com/wozlol/Uphora/releases/download/v#{version}/Uphora-#{version}.dmg"
   name "Uphora"
